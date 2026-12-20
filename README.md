@@ -10,7 +10,7 @@ Windows-only, Python + PyQt6. Работает напрямую через HID, 
 
 - Покраска отдельных клавиш и групп: выделение кликом или рамкой, пакетная заливка.
 - 16 эффектов: статичный, дыхание, радуга, волна, амбилайт, игра, змейка, звёздный дождь, цветовой цикл, пульс, сканер, реактивный и 4 аудио-эффекта.
-- 15 игровых пресетов: CS2, Dota 2, LoL, Apex Legends, Fortnite, Valorant, Minecraft, GTA V, Escape from Tarkov, R6 Siege, CoD Warzone, WoW, Elden Ring, Cyberpunk 2077, Battlefield.
+- 16 игровых пресетов: CS2, Dota 2, LoL, Apex Legends, Fortnite, Valorant, Minecraft, GTA V, Escape from Tarkov, R6 Siege, CoD Warzone, CoD MW4, WoW, Elden Ring, Cyberpunk 2077, Battlefield.
 - Ambilight: захват экрана, сетка колонок и строк, сглаживание, насыщенность и яркость.
 - Аудио-реактивные эффекты: WASAPI loopback, спектр, осциллограф, пульс.
 - Тёмная и светлая темы, тёмный заголовок окна в Windows.

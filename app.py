@@ -386,6 +386,17 @@ GAME_PRESETS = {
             "X",
         ],
     },
+    "CoD MW4": {
+        "color": (0, 170, 255),
+        "keys": [
+            "W", "A", "S", "D",
+            "LShift", "LCtrl", "C", "Space",
+            "F", "R", "Q", "E", "G", "V",
+            "Tab", "M",
+            "1", "2", "3", "4", "5",
+            "X", "B",
+        ],
+    },
     "WoW": {
         "color": (220, 180, 40),
         "keys": [
@@ -1279,7 +1290,7 @@ class MainWindow(QMainWindow):
         reset_row.addStretch(1)
         form.addLayout(reset_row)
 
-        about = QLabel("Wakizashi RGB · v1.9.2\nПодсветка клавиатуры SinoWealth (AULA F87 Pro и совместимые)")
+        about = QLabel("Wakizashi RGB · v1.9.3\nПодсветка клавиатуры SinoWealth (AULA F87 Pro и совместимые)")
         about.setStyleSheet(f"color: {self._tokens['text_muted']}; font-size: 11px;")
         form.addWidget(about)
 
